@@ -4,7 +4,7 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Treatments } from './components/Treatments';
 import { StudioAbout } from './components/StudioAbout';
-import { Technology } from './components/Technology';
+import { Technology } from "./Technology";
 import { WhyChoose } from './components/WhyChoose';
 import { TeamSection } from './components/TeamSection';
 import { Testimonials } from './components/Testimonials';
