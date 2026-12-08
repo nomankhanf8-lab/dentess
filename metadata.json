@@ -1,0 +1,6 @@
+{
+  "name": "DENTESS",
+  "description": "DENTESS DENTAL STUDIO — Every Smile Deserves Beautiful Care. Luxury modern dentistry, thoughtful treatments, and personalized care in a calm setting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

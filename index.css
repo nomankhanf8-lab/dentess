@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-teal-primary: #063C3B;
+  --color-teal-dark: #032D2D;
+  --color-teal-secondary: #164D4A;
+  --color-muted-sage: #A7B9AE;
+  --color-ivory: #F5F0E7;
+  --color-cream: #EAE3D8;
+  --color-charcoal: #202927;
+  --color-muted-text: #A9B8B1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #202927;
+    background-color: #F5F0E7;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Responsive editorial typography scale */
+.type-hero {
+  font-size: clamp(2.75rem, 5.1vw, 4.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+
+.type-section {
+  font-size: clamp(2.15rem, 3.6vw, 3.25rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+}
+
+.type-card-title {
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+/* Subtle ambient background glow for dark teal panels */
+@keyframes ambientDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.38;
+  }
+  50% {
+    transform: translate3d(16px, -12px, 0) scale(1.04);
+    opacity: 0.56;
+  }
+}
+
+.ambient-glow {
+  animation: ambientDrift 15s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ambient-glow {
+    animation: none;
+  }
+}
+
+/* Seamless horizontal blend for desktop hero portrait */
+@media (min-width: 1024px) {
+  .hero-photo-mask {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.65) 20%,
+      black 38%,
+      black 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.65) 20%,
+      black 38%,
+      black 100%
+    );
+  }
+}
